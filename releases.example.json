@@ -1,0 +1,30 @@
+{
+  "service": "checkout-api",
+  "namespace": "development",
+  "currentVersion": "v1.3.0",
+  "maxErrorRate": 0.01,
+  "minRequests": 100,
+  "releases": [
+    {
+      "version": "v1.3.0",
+      "revision": 3,
+      "requests": 1000,
+      "errors": 70,
+      "deployedAt": "2026-12-15T09:00:00Z"
+    },
+    {
+      "version": "v1.2.0",
+      "revision": 2,
+      "requests": 10000,
+      "errors": 12,
+      "deployedAt": "2026-12-14T09:00:00Z"
+    },
+    {
+      "version": "v1.1.0",
+      "revision": 1,
+      "requests": 50,
+      "errors": 0,
+      "deployedAt": "2026-12-13T09:00:00Z"
+    }
+  ]
+}
